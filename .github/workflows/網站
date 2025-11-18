@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>個人簡介 — 喜歡唱歌</title>
+  <meta name="description" content="簡潔風格的個人頁面範本 - 興趣：唱歌" />
+  <style>
+    :root{
+      --bg:#f7f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#111827;
+      --accent-2:#2563eb;
+      --radius:12px;
+      --glass: rgba(17,24,39,0.04);
+      font-family: "Segoe UI", Roboto, "Noto Sans TC", "Helvetica Neue", Arial, sans-serif;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased;}
+    a{color:var(--accent-2);text-decoration:none}
+    .wrap{max-width:900px;margin:40px auto;padding:20px}
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+      border:1px solid var(--glass);
+    }
+
+    /* Header */
+    .header{display:flex;align-items:center;gap:18px}
+    .avatar{
+      width:92px;height:92px;border-radius:14px;background:#e8eefc;flex:0 0 92px;
+      display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--muted);overflow:hidden;
+    }
+    .name h1{margin:0;font-size:1.4rem;letter-spacing:-0.02em}
+    .name p{margin:6px 0 0;color:var(--muted)}
+
+    /* Layout */
+    .grid{display:grid;grid-template-columns:1fr 300px;gap:18px;margin-top:18px}
+    @media (max-width:820px){ .grid{grid-template-columns:1fr} .header{flex-direction:row} }
+
+    /* Main content */
+    section h2{margin:0 0 10px 0;font-size:1rem}
+    .lead{color:var(--muted);line-height:1.6;margin:0 0 12px 0}
+
+    /* interests / tags */
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{background:linear-gradient(180deg, #fff, #fbfdff);padding:8px 12px;border-radius:999px;border:1px solid var(--glass);font-size:0.9rem;color:var(--accent);}
+
+    /* audio card */
+    .audio-player{display:flex;flex-direction:column;gap:10px}
+    audio{width:100%;outline:none}
+
+    /* sidebar */
+    .sidebar .box{margin-bottom:12px;padding:14px;border-radius:10px;background:linear-gradient(180deg,#ffffff,#fbfdff);border:1px solid var(--glass)}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    .btn{
+      display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:var(--accent-2);color:#fff;font-weight:600;border:none;cursor:pointer;text-decoration:none;
+    }
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:0.9rem}
+    /* small touches */
+    .meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .meta{font-size:0.9rem;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card header" role="banner" aria-label="個人資訊">
+      <div class="avatar" aria-hidden="true">
+        音
+      </div>
+      <div class="name" style="flex:1">
+        <h1>你的名字</h1>
+        <p class="meta">興趣：唱歌 · 偏好風格：簡潔、乾淨、專注聲音</p>
+        <div class="meta-row">
+          <div class="meta">位置：你的城市</div>
+          <div class="meta">職業/身分：歌手 / 音樂愛好者</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+        <a class="btn" href="mailto:you@example.com" aria-label="聯絡我">聯絡我</a>
+        <a class="btn" href="#sample" style="background:transparent;color:var(--accent-2);border:1px solid var(--accent-2)">聽我的音檔</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <main>
+        <div class="card" role="main">
+          <section aria-labelledby="about">
+            <h2 id="about">關於我</h2>
+            <p class="lead">我喜歡唱歌，重視情感表達與清晰的聲音。這是一個簡潔的個人頁面範本，聚焦在介紹與展示聲音樣本，讓聽眾快速了解我的風格。</p>
+          </section>
+
+          <section aria-labelledby="interests" style="margin-top:16px">
+            <h2 id="interests">我的興趣</h2>
+            <div class="tags" aria-hidden="false">
+              <div class="tag">唱歌</div>
+              <div class="tag">聲音表情</div>
+              <div class="tag">翻唱</div>
+              <div class="tag">小型演出</div>
+            </div>
+          </section>
+
+          <section id="sample" aria-labelledby="music" style="margin-top:16px">
+            <h2 id="music">聲音樣本</h2>
+            <p class="lead">以下放置你的錄音或試唱片段。
